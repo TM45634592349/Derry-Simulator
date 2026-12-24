@@ -17,4 +17,5 @@ This project was developed with AI coding assistance (including Claude) alongsid
 ## Copyright
 © 2026 TM45634592349. All rights reserved.
 
-Play here: https://tm45634592349.github.io/Derry-Simulator/
+## Play here
+https://tm45634592349.github.io/Derry-Simulator/
