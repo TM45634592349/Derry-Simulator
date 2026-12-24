@@ -5,5 +5,14 @@ A satirical 2.5D isometric browser game set in Derry/Londonderry, Northern Irela
 ## Disclaimer
 This is a satirical fan project. None of the included locations, businesses, or organisations are affiliated with, endorse, or sponsor this game. This game does not endorse violence or sectarianism.
 
+## Privacy Notice
+This game does not require an account and does not collect, store, or sell personal data. High scores and settings are saved locally in your browser (`localStorage`). Joining 8-player co-op uses PeerJS (WebRTC), which routes signalling through the PeerJS broker and connects players directly (so players' IP addresses may be visible to others in the same room).
+
+## Contact & Takedown Requests
+For enquiries, copyright, or removal requests, please contact: `gregsummers707@gmail.com`
+
+## AI Disclosure
+This project was developed with AI coding assistance (including Claude) alongside manual direction, testing, and iteration.
+
 ## Copyright
 © 2026 TM45634592349. All rights reserved.
