@@ -20,7 +20,7 @@ The game saves these in your browser's storage. They are not sent to me.
 - Your high score, tallest bonfire, character, strength and fitness levels, and display settings.
 - The player name you last used in co-op.
 - A random ID that lets you rejoin a co-op room after a refresh. It goes when you close the tab.
-- A freeze report, only if the game locks up. It says what the game was doing, plus your screen size and browser type. It stays on your device unless you copy it and send it to someone.
+- A freeze report, only if the game locks up. It says what the game was doing, plus your screen size and browser type. It stays on your device unless you copy it and share it yourself.
 
 To delete all of this, clear the site data for the game in your browser settings.
 
@@ -48,14 +48,11 @@ Players in the room also receive your player name, your character's appearance a
 ### Links to other sites
 The game links to GitHub and Ko-fi. Nothing is sent to them until you open a link. If you support the game, Ko-fi and its payment provider (PayPal or Stripe) handle the payment. They share some of your details with me: your display name, email address and any message, your legal name and, for card payments, the address linked to the card and limited bank details. I never see your full card number. Ko-fi explains this in [What information do supporters share?](https://help.ko-fi.com/hc/en-us/articles/360009392953-Supporting-a-Creator-Public-and-Private-Options)
 
-### If you email me
-I will have your email address and whatever you write. I only use them to deal with your message, and I will delete them if you ask.
-
 ### Children
 The game does not ask for anyone's age or real name. Children should check with a parent or guardian before playing co-op, because of the IP address point above.
 
-### Your rights
-You can ask me what personal data I hold about you, and ask me to correct or delete it, using the email address below. If you have only played the game, I hold none. If you are in the UK and are unhappy with my answer, you can complain to the [Information Commissioner's Office](https://ico.org.uk/make-a-complaint/).
+### What I hold
+If you have only played the game, I hold no personal data about you. The only details I could have are ones from a Ko-fi payment or a message you chose to send, and I only use them for that. The [Information Commissioner's Office](https://ico.org.uk/) explains your data protection rights in the UK.
 
 ### Changes
 If the game changes how it handles data, I will update this policy and the date at the top.
