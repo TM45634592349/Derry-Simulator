@@ -1,5 +1,7 @@
 # Derry Simulator
 
+<img width="1917" height="1197" alt="screenshot 1" src="https://github.com/user-attachments/assets/9879e4ea-2163-48af-8377-b49d78f6d10f" />
+
 A satirical 2.5D isometric browser game set in Derry/Londonderry, Northern Ireland. Stack 20 pallets to build a bonfire — solo or in up to 8-player co-op.
 
 ## Disclaimer
