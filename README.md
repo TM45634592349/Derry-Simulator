@@ -8,8 +8,20 @@ A satirical 2.5D isometric browser game set in Derry/Londonderry, Northern Irela
 This is a satirical fan project. None of the included locations, businesses, or organisations are affiliated with, endorse, or sponsor this game. This game does not endorse violence or sectarianism.
 
 ## Privacy Notice
-This game does not require an account and does not collect, store, or sell personal data. High scores and settings are saved locally in your browser (`localStorage`). Joining 8-player co-op uses PeerJS (WebRTC), which routes signalling through the PeerJS broker and connects players directly (so players' IP addresses may be visible to others in the same room).
+This game does not require an account, and I do not collect, store or sell personal data. High scores, settings and your character are saved locally in your browser (`localStorage`). Clearing your browser data deletes them.
 
+The game is hosted on GitHub Pages, which, like any web host, can see your IP address.
+
+**Co-op (optional, up to 8 players)** uses third-party services that I do not run:
+
+- **Loading co-op:** the PeerJS library is downloaded from unpkg or jsDelivr.
+- **Finding a room:** the PeerJS server matches your room code to the host.
+- **Direct connection:** where possible, players connect directly using WebRTC, with help from Google and PeerJS servers. Other players in the room may be able to see your IP address.
+- **Relay connection:** the game also connects to free public relay servers (EMQX, HiveMQ, shiftr.io and Eclipse Mosquitto) while you host or join a room. If a direct connection fails, game messages go through one of them. These messages are encrypted using a key made from the room code, so only share your code with people you trust.
+
+These services can see your IP address, and their own privacy policies apply. Other players in the room receive your chosen player name, your character's appearance and what you do in the game. Please do not use your real name if you would rather keep it private.
+
+Solo Play does not use any of the co-op services. Opening the Host Co-op or Join Co-op screen loads the PeerJS library.
 ## Contact & Takedown Requests
 For enquiries, copyright, or removal requests, please contact: `gregsummers707@gmail.com`
 
