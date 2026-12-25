@@ -21,3 +21,8 @@ This project was developed with AI coding assistance (including Claude) alongsid
 
 ## Play here
 https://tm45634592349.github.io/Derry-Simulator/
+
+## Support the Project
+Enjoying the game? You can support future updates by buying me a pint!
+
+[![Buy Me a Pint](https://img.shields.io/badge/Buy%20Me%20a%20Pint-%F0%9F%8D%BA-FFDD00?style=for-the-badge)](https://ko-fi.com/derrysimulatorgame)
