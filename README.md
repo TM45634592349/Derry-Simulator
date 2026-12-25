@@ -7,21 +7,59 @@ A satirical 2.5D isometric browser game set in Derry/Londonderry, Northern Irela
 ## Disclaimer
 This is a satirical fan project. None of the included locations, businesses, or organisations are affiliated with, endorse, or sponsor this game. This game does not endorse violence or sectarianism.
 
-## Privacy Notice
-This game does not require an account, and I do not collect, store or sell personal data. High scores, settings and your character are saved locally in your browser (`localStorage`). Clearing your browser data deletes them.
+## Privacy Policy
+*Last updated: 25 December 2026*
 
-The game is hosted on GitHub Pages, which, like any web host, can see your IP address.
+This policy covers Derry Simulator, a free browser game made by one person (TM45634592349, "I" below).
 
-**Co-op (optional, up to 8 players)** uses third-party services that I do not run:
+**In short:** there are no accounts, ads, analytics or cookies in the game. Your progress is saved on your own device and I never see it. Co-op is optional, and it uses a few outside services that can see your IP address.
 
-- **Loading co-op:** the PeerJS library is downloaded from unpkg or jsDelivr.
-- **Finding a room:** the PeerJS server matches your room code to the host.
-- **Direct connection:** where possible, players connect directly using WebRTC, with help from Google and PeerJS servers. Other players in the room may be able to see your IP address.
-- **Relay connection:** the game also connects to free public relay servers (EMQX, HiveMQ, shiftr.io and Eclipse Mosquitto) while you host or join a room. If a direct connection fails, game messages go through one of them. These messages are encrypted using a key made from the room code, so only share your code with people you trust.
+### What is saved on your device
+The game saves these in your browser's storage. They are not sent to me.
 
-These services can see your IP address, and their own privacy policies apply. Other players in the room receive your chosen player name, your character's appearance and what you do in the game. Please do not use your real name if you would rather keep it private.
+- Your high score, tallest bonfire, character, strength and fitness levels, and display settings.
+- The player name you last used in co-op.
+- A random ID that lets you rejoin a co-op room after a refresh. It goes when you close the tab.
+- A freeze report, only if the game locks up. It says what the game was doing, plus your screen size and browser type. It stays on your device unless you copy it and send it to someone.
 
-Solo Play does not use any of the co-op services. Opening the Host Co-op or Join Co-op screen loads the PeerJS library.
+To delete all of this, clear the site data for the game in your browser settings.
+
+### Hosting
+The game is hosted on GitHub Pages. GitHub logs visitors' IP addresses for security, whether or not they have a GitHub account. I cannot see those logs. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
+### Solo Play
+Solo Play does not contact any of the co-op services below.
+
+### Co-op (optional, up to 8 players)
+Opening the Host Co-op or Join Co-op screen, or an invite link, downloads the PeerJS library. Hosting or joining a room then connects you to the other players. I do not run any of these services:
+
+| Service | What it is for | What it can see |
+|---|---|---|
+| unpkg, or jsDelivr if unpkg fails | Downloading the PeerJS library | Your IP address and browser type |
+| PeerJS server | Matching your room code to the host | Your IP address, the room code and connection details |
+| Google STUN servers | Helping players' devices find each other | Your IP address |
+
+Their own policies apply: [jsDelivr](https://jsdelivr.com/privacy-policy-jsdelivr-net), [PeerJS server](https://github.com/peers/peerjs-server/blob/master/PRIVACY.md) and [Google](https://policies.google.com/privacy).
+
+Once connected, the game runs directly between players' devices over an encrypted WebRTC connection. **Other players in the room may be able to see your IP address**, so only share your room code with people you trust.
+
+Players in the room also receive your player name, your character's appearance and levels, and what you do in the game, including quick chat messages. There is no voice chat and no free typing. The name is up to you, so please do not use your real one if you would rather keep it private.
+
+### Links to other sites
+The game links to GitHub and Ko-fi. Nothing is sent to them until you open a link. If you support the game, Ko-fi and its payment provider (PayPal or Stripe) handle the payment. They share some of your details with me: your display name, email address and any message, your legal name and, for card payments, the address linked to the card and limited bank details. I never see your full card number. Ko-fi explains this in [What information do supporters share?](https://help.ko-fi.com/hc/en-us/articles/360009392953-Supporting-a-Creator-Public-and-Private-Options)
+
+### If you email me
+I will have your email address and whatever you write. I only use them to deal with your message, and I will delete them if you ask.
+
+### Children
+The game does not ask for anyone's age or real name. Children should check with a parent or guardian before playing co-op, because of the IP address point above.
+
+### Your rights
+You can ask me what personal data I hold about you, and ask me to correct or delete it, using the email address below. If you have only played the game, I hold none. If you are in the UK and are unhappy with my answer, you can complain to the [Information Commissioner's Office](https://ico.org.uk/make-a-complaint/).
+
+### Changes
+If the game changes how it handles data, I will update this policy and the date at the top.
+
 ## Contact & Takedown Requests
 For enquiries, copyright, or removal requests, please contact: `gregsummers707@gmail.com`
 
