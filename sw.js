@@ -1,7 +1,7 @@
 // Derry Simulator: keeps a copy of the game on the device so solo play works with no signal.
 // Online, the newest upload always wins; the saved copy is only used when the network can't answer.
 // It never needs changing when a new version of the game goes up.
-const C='derry-sim-1',PAGE='./',FILES=['manifest.webmanifest','icon-192.png','icon-512.png','icon-round-512.png'];
+const C='derry-sim-1',PAGE='./',FILES=['manifest.webmanifest','icon-192.png','icon-512.png','icon-round-512.png','peerjs.min.js'];
 const at=u=>new URL(u,self.registration.scope).href;
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(C).then(async c=>{
   await c.add(new Request(at(PAGE),{cache:'no-cache'}));

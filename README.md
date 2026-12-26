@@ -4,11 +4,54 @@
 
 A satirical 2.5D isometric browser game set in Derry/Londonderry, Northern Ireland. Stack 20 pallets to build a bonfire — solo or in up to 8-player co-op.
 
+## Play here
+**https://tm45634592349.github.io/Derry-Simulator/**
+
+Free, with no account needed. It runs in the browser on phones, tablets and computers.
+
+## Features
+- Solo play, or online co-op for up to 8 players with a room code
+- Keyboard and mouse or touch controls
+- Can be installed as an app, with its own icon
+- Solo Play works with no internet once the game has been opened online
+- Graphics settings in the pause menu: Auto, Full or Light
+- Your scores and character are saved on your device
+
+## Install it as an app
+- **Android:** open the game in Chrome, then choose Install app or Add to Home screen from the menu.
+- **Windows:** open it in Chrome or Edge and use the install button in the address bar.
+- **iPhone and iPad:** open it in Safari, tap Share, then Add to Home Screen. Open it from there once while online so it can save itself.
+
+## Controls
+
+| Keyboard and mouse | Action |
+|---|---|
+| WASD | Move |
+| Shift | Sprint and barge |
+| E | Interact |
+| 1 to 0 | Items (1 is always Shout) |
+| Click | Use or throw what you hold |
+| Space | Melee, hold to kick |
+| Q | Dodge roll, or hop out of a vehicle |
+| X | Drop weapon |
+| R / G | Eat / drop food |
+| F | Roman candle |
+| H | Horn, or siren in a police vehicle |
+| T | Phone |
+| Tab | City map |
+| M / N | Mute / music |
+| V / C | PvP on or off / quick chat (co-op) |
+
+On a touch screen, drag with your left thumb to move and use the buttons on the right. The full list is under **Controls** on the main menu.
+
+## Found a bug?
+Pause the game, tap **Bug report**, and paste the copied text into an [issue](https://github.com/TM45634592349/Derry-Simulator/issues) with a line about what happened. Issues are public, so read it over first.
+
 ## Disclaimer
 This is a satirical fan project. None of the included locations, businesses, or organisations are affiliated with, endorse, or sponsor this game. This game does not endorse violence or sectarianism.
 
 ## Privacy Policy
-*Last updated: 25 December 2026*
+*Last updated: 26 December 2026*
 
 This policy covers Derry Simulator, a free browser game made by one person (TM45634592349, "I" below).
 
@@ -17,12 +60,17 @@ This policy covers Derry Simulator, a free browser game made by one person (TM45
 ### What is saved on your device
 The game saves these in your browser's storage. They are not sent to me.
 
-- Your high score, tallest bonfire, character, strength and fitness levels, and display settings.
+- Your high score, tallest bonfire, character, strength and fitness levels, and display settings. A spare copy is kept in case the first one is damaged.
+- A copy of the game itself, so Solo Play works with no internet.
 - The player name you last used in co-op.
 - A random ID that lets you rejoin a co-op room after a refresh. It goes when you close the tab.
-- A freeze report, only if the game locks up. It says what the game was doing, plus your screen size and browser type. It stays on your device unless you copy it and share it yourself.
+- A freeze report, only if the game locks up. It says what the game was doing, any errors, your graphics settings and speed, plus your screen size and browser type. It stays on your device unless you copy it and share it yourself.
 
-To delete all of this, clear the site data for the game in your browser settings.
+The Bug report button in the pause menu copies the same kind of details to your clipboard. Nothing is sent unless you paste it somewhere yourself.
+
+The game may ask your browser not to clear this data when your device runs low on space.
+
+To delete all of this, clear the site data for the game in your browser settings. This also deletes your progress.
 
 ### Hosting
 The game is hosted on GitHub Pages. GitHub logs visitors' IP addresses for security, whether or not they have a GitHub account. I cannot see those logs. See the [GitHub Privacy Statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
@@ -31,11 +79,11 @@ The game is hosted on GitHub Pages. GitHub logs visitors' IP addresses for secur
 Solo Play does not contact any of the co-op services below.
 
 ### Co-op (optional, up to 8 players)
-Opening the Host Co-op or Join Co-op screen, or an invite link, downloads the PeerJS library. Hosting or joining a room then connects you to the other players. I do not run any of these services:
+Opening the Host Co-op or Join Co-op screen, or an invite link, loads the PeerJS library. This normally comes from the same place as the game, and from an outside site only if that copy cannot be loaded. Hosting or joining a room then connects you to the other players. I do not run any of these services:
 
 | Service | What it is for | What it can see |
 |---|---|---|
-| unpkg, or jsDelivr if unpkg fails | Downloading the PeerJS library | Your IP address and browser type |
+| unpkg, or jsDelivr if unpkg fails | Backup for downloading the PeerJS library, only if the game's own copy fails | Your IP address and browser type |
 | PeerJS server | Matching your room code to the host | Your IP address, the room code and connection details |
 | Google STUN servers | Helping players' devices find each other | Your IP address |
 
@@ -66,8 +114,7 @@ This project was developed with AI coding assistance (including Claude) alongsid
 ## Copyright
 © 2026 TM45634592349. All rights reserved.
 
-## Play here
-https://tm45634592349.github.io/Derry-Simulator/
+This does not cover [PeerJS](https://peerjs.com) (`peerjs.min.js`), which is included under the MIT licence. Its copyright notice and licence are at the top of that file.
 
 ## Support the Project
 Enjoying the game? You can support future updates by buying me a pint!
