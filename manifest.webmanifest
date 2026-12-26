@@ -1,0 +1,20 @@
+{
+  "id": "/Derry-Simulator/",
+  "name": "Derry Simulator",
+  "short_name": "Derry Sim",
+  "description": "Stack 20 pallets, build the bonfire, mind the potholes. On your own or with up to 8 of you.",
+  "lang": "en-GB",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#004e35",
+  "theme_color": "#00563b",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"},
+    {"src": "icon-round-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
