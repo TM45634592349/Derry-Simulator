@@ -44,6 +44,11 @@ Free, with no account needed. It runs in the browser on phones, tablets and comp
 
 On a touch screen, drag with your left thumb to move and use the buttons on the right. The full list is under **Controls** on the main menu.
 
+## Co-op will not connect on the same Wi-Fi?
+If one of you is on a Windows PC, Windows may be hiding it from other devices. On your own home Wi-Fi, open **Settings > Network & internet > Wi-Fi** on the PC, open your network's properties and choose **Private network**. Leave public and shared Wi-Fi on Public.
+
+If that does not help, turn off any VPN, or put one device on mobile data.
+
 ## Found a bug?
 Pause the game, tap **Bug report**, and paste the copied text into an [issue](https://github.com/TM45634592349/Derry-Simulator/issues) with a line about what happened. Issues are public, so read it over first.
 
